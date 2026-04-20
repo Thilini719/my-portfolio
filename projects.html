@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Projects | Thilini Chathurya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #06080f;
+      --card: rgba(20, 20, 48, 0.72);
+      --line: rgba(160, 255, 230, 0.25);
+      --text: #e7fffb;
+      --muted: #a6cbc3;
+      --accent: #63f5c9;
+      --accent-2: #48d2ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Manrope", sans-serif;
+      background: radial-gradient(circle at 15% 15%, #1a1f52 0%, transparent 35%),
+                  radial-gradient(circle at 85% 30%, #21163f 0%, transparent 30%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding: 2.2rem 0 3rem;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 0.55rem;
+    }
+
+    .lead {
+      color: var(--muted);
+      margin-bottom: 1.3rem;
+    }
+
+    .top-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 1.4rem;
+    }
+
+    .btn {
+      display: inline-block;
+      border-radius: 12px;
+      min-width: 180px;
+      text-align: center;
+      padding: 0.75rem 1.1rem;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: rgba(14, 16, 42, 0.5);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .project {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .project h3 {
+      font-family: "Syne", sans-serif;
+      font-size: 1.12rem;
+    }
+
+    .project p {
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .project-media {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: rgba(14, 14, 40, 0.58);
+      width: 100%;
+      height: 220px;
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .tag {
+      width: fit-content;
+      font-size: 0.78rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--accent);
+      padding: 0.28rem 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .project a {
+      width: fit-content;
+      text-decoration: none;
+      color: #071f25;
+      background: linear-gradient(115deg, #9cf1db, #7be0ff);
+      border-radius: 10px;
+      padding: 0.5rem 0.8rem;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 980px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>All Projects</h1>
+    <p class="lead">A complete list of design and development work.</p>
+    <div class="top-actions">
+      <a class="btn btn-ghost" href="index.html#projects">Back to Home</a>
+    </div>
+
+    <section class="projects-grid">
+          <article class="panel project reveal">
+            <span class="tag">Figma</span>
+            <h3>Education application</h3>
+            <div class="project-media">
+              <img src="assets/img/img4.png" alt="Education application project preview">
+            </div>
+            <p>Designed an Education App UI using Figma, focusing on a clean and user-friendly interface for accessing courses, lessons, and learning resources.</p>
+            <a href="https://www.figma.com/design/4QoOYXO0JrhwWprt3dFlbW/Edumart?node-id=0-1&t=6EfdhIus7zuvpdv1-1" target="_blank" rel="noopener noreferrer">View Design</a>
+          </article>
+
+          <article class="panel project reveal">
+            <span class="tag">Figma</span>
+            <h3>Clothing Store System</h3>
+            <div class="project-media">
+              <img src="assets/img/img5.png" alt="Clothing Store System project preview">
+            </div>
+            <p>Designed a clothing website UI in Figma and developed the interface by converting the design into a functional web application.</p>
+            <a href="https://www.figma.com/design/cMipFVTgZsLY6DvLNDMAhb/clothes?node-id=0-1&t=6EfdhIus7zuvpdv1-1" target="_blank" rel="noopener noreferrer">View Design</a>
+          </article>
+
+          <article class="panel project reveal">
+            <span class="tag">Figma</span>
+            <h3>Chat Application</h3>
+            <div class="project-media">
+              <img src="assets/img/img6.png" alt="Chat Application project preview">
+            </div>
+            <p>Designed a chat application interface using Figma, focusing on a clean layout for real-time messaging, user conversations, and easy communication.</p>
+            <a href="https://www.figma.com/design/6aKYIPjBF7llYTWHup4w6P/chat-app?t=6EfdhIus7zuvpdv1-1" target="_blank" rel="noopener noreferrer">View Design</a>
+          </article>
+
+          <article class="panel project reveal">
+            <span class="tag">Figma</span>
+            <h3>Education web system</h3>
+            <div class="project-media">
+              <img src="assets/img/img10.png" alt="Education web system project preview">
+            </div>
+            <p>Designed an education web system interface using Figma, focusing on a clean layout for course management, student progress tracking, and interactive learning experiences.</p>
+            <a href="https://www.figma.com/site/R8lyZxLA0FUWFoEVBOZupm/web?node-id=19-2193&t=OkF7wCGQIhCDJe3Z-1" target="_blank" rel="noopener noreferrer">View Design</a>
+          </article>
+
+      <article class="panel project reveal is-extra">
+        <span class="tag">System</span>
+        <h3>Hotel management system</h3>
+        <div class="project-media">
+          <img src="assets/img/img7.png" alt="Hotel management system project preview">
+        </div>
+        <p>Designed a brand-led coffee shop site concept with stronger storytelling, product emphasis, and simple call-to-action flow.</p>
+        <a href="https://github.com/Thilini719/Hotel_system" target="_blank" rel="noopener noreferrer">View Repository</a>
+      </article>
+
+          <article class="panel project reveal">
+            <span class="tag">Web App</span>
+            <h3>Photographic Studio Website</h3>
+            <div class="project-media">
+              <img src="assets/img/img8.jpg" alt="Photographic Studio Website project preview">
+            </div>
+            <p>Developed a practical studio website with a cleaner structure, content presentation, and usability focus.</p>
+            <a href="https://github.com/thilinichathurya/web-app" target="_blank" rel="noopener noreferrer">View Repository</a>
+          </article>
+
+          <article class="panel project reveal is-extra">
+            <span class="tag">System</span>
+            <h3>HR Management System</h3>
+            <div class="project-media">
+              <img src="assets/img/img9.jpg" alt="HR Management System project preview">
+            </div>
+            <p>Collaborated on an HR system project covering employee management workflows and organized backend-integrated modules.</p>
+            <a href="https://github.com/Awishka-2002/HR-Management-system" target="_blank" rel="noopener noreferrer">View Repository</a>
+          </article>
+        
+    </section>
+  </main>
+</body>
+</html>
